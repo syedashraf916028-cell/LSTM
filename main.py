@@ -4,7 +4,7 @@ import numpy as np
 from tensorflow.keras.models import load_model
 
 st.write("hellow,welcome to my streamlit app! lets try predict stocks ")
-model=load_model("LSTM_model.keras")
+model=load_model("LSTM_Model.keras")
 scaler = joblib.load ("LSTM_scaler.pkl")
 # take the input from the user 
 prices = st.text_input("Enter the stock data (comma-separated):")    
